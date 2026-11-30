@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-11-29T21:37:32.129235+00:00",
-  "updatedAtCST": "2026-11-30 05:37 CST",
-  "dateFrom": "2026-11-29",
-  "dateTo": "2027-02-27",
+  "updatedAt": "2026-11-30T08:58:47.438135+00:00",
+  "updatedAtCST": "2026-11-30 16:58 CST",
+  "dateFrom": "2026-11-30",
+  "dateTo": "2027-02-28",
   "totalTickers": 30,
   "dataNote": "数据来源：Polygon（主）+ SEC EDGAR（新上市兜底）。FMP免费层不支持按ticker查询已禁用。",
   "stats": {
@@ -10,7 +10,7 @@
     "confirmed2": 0,
     "single": 2,
     "conflict": 0,
-    "urgent7d": 1
+    "urgent7d": 2
   },
   "alerts": {
     "conflicts": [],
@@ -19,7 +19,13 @@
         "ticker": "NVDA",
         "exDate": "2026-12-02",
         "type": "现金分红",
-        "daysLeft": 3
+        "daysLeft": 2
+      },
+      {
+        "ticker": "GOOGL",
+        "exDate": "2026-12-07",
+        "type": "现金分红",
+        "daysLeft": 7
       }
     ],
     "newTickers": []
@@ -45,7 +51,7 @@
       "secUrl": null,
       "isNewTicker": false,
       "ipoNote": "",
-      "daysLeft": 3
+      "daysLeft": 2
     },
     {
       "ticker": "GOOGL",
@@ -67,7 +73,7 @@
       "secUrl": null,
       "isNewTicker": false,
       "ipoNote": "",
-      "daysLeft": 8
+      "daysLeft": 7
     }
   ],
   "tickerMeta": {
