@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-03T16:12:16.381225+00:00",
-  "updatedAtCST": "2026-12-04 00:12 CST",
-  "dateFrom": "2026-12-03",
-  "dateTo": "2027-03-03",
+  "updatedAt": "2026-12-04T01:28:46.400974+00:00",
+  "updatedAtCST": "2026-12-04 09:28 CST",
+  "dateFrom": "2026-12-04",
+  "dateTo": "2027-03-04",
   "totalTickers": 30,
   "dataNote": "数据来源：Polygon（主）+ SEC EDGAR（新上市兜底）。FMP免费层不支持按ticker查询已禁用。",
   "stats": {
@@ -19,7 +19,7 @@
         "ticker": "GOOGL",
         "exDate": "2026-12-07",
         "type": "现金分红",
-        "daysLeft": 4
+        "daysLeft": 3
       }
     ],
     "newTickers": []
@@ -45,7 +45,7 @@
       "secUrl": null,
       "isNewTicker": false,
       "ipoNote": "",
-      "daysLeft": 4
+      "daysLeft": 3
     },
     {
       "ticker": "MSFT",
@@ -67,7 +67,7 @@
       "secUrl": null,
       "isNewTicker": false,
       "ipoNote": "",
-      "daysLeft": 77
+      "daysLeft": 76
     }
   ],
   "tickerMeta": {
