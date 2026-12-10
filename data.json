@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-10T04:35:53.672024+00:00",
-  "updatedAtCST": "2026-12-10 12:35 CST",
+  "updatedAt": "2026-12-10T14:51:27.027034+00:00",
+  "updatedAtCST": "2026-12-10 22:51 CST",
   "dateFrom": "2026-12-10",
   "dateTo": "2027-03-10",
   "totalTickers": 30,
   "dataNote": "数据来源：Polygon（主）+ SEC EDGAR（新上市兜底）。FMP免费层不支持按ticker查询已禁用。",
   "stats": {
-    "total": 3,
+    "total": 4,
     "confirmed2": 0,
-    "single": 3,
+    "single": 4,
     "conflict": 0,
     "urgent7d": 1
   },
@@ -46,6 +46,28 @@
       "isNewTicker": false,
       "ipoNote": "",
       "daysLeft": 4
+    },
+    {
+      "ticker": "AVGO",
+      "exDate": "2026-12-21",
+      "type": "CASH",
+      "typeLabel": "现金分红",
+      "declarationDate": "2026-12-09",
+      "recordDate": "2026-12-21",
+      "payDate": "2026-12-31",
+      "cashAmount": 0.72,
+      "ratio": null,
+      "splitTo": null,
+      "splitFrom": null,
+      "confidence": "single",
+      "conflicts": [],
+      "sourcePoly": true,
+      "sourceFmp": false,
+      "sourceSec": false,
+      "secUrl": null,
+      "isNewTicker": false,
+      "ipoNote": "",
+      "daysLeft": 11
     },
     {
       "ticker": "LLY",
