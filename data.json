@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-13T13:51:56.771440+00:00",
-  "updatedAtCST": "2026-12-13 21:51 CST",
-  "dateFrom": "2026-12-13",
-  "dateTo": "2027-03-13",
+  "updatedAt": "2026-12-14T04:42:15.682864+00:00",
+  "updatedAtCST": "2026-12-14 12:42 CST",
+  "dateFrom": "2026-12-14",
+  "dateTo": "2027-03-14",
   "totalTickers": 30,
   "dataNote": "数据来源：Polygon（主）+ SEC EDGAR（新上市兜底）。FMP免费层不支持按ticker查询已禁用。",
   "stats": {
@@ -10,7 +10,7 @@
     "confirmed2": 0,
     "single": 5,
     "conflict": 0,
-    "urgent7d": 1
+    "urgent7d": 2
   },
   "alerts": {
     "conflicts": [],
@@ -19,7 +19,13 @@
         "ticker": "META",
         "exDate": "2026-12-14",
         "type": "现金分红",
-        "daysLeft": 1
+        "daysLeft": 0
+      },
+      {
+        "ticker": "AVGO",
+        "exDate": "2026-12-21",
+        "type": "现金分红",
+        "daysLeft": 7
       }
     ],
     "newTickers": []
@@ -45,7 +51,7 @@
       "secUrl": null,
       "isNewTicker": false,
       "ipoNote": "",
-      "daysLeft": 1
+      "daysLeft": 0
     },
     {
       "ticker": "AVGO",
@@ -67,7 +73,7 @@
       "secUrl": null,
       "isNewTicker": false,
       "ipoNote": "",
-      "daysLeft": 8
+      "daysLeft": 7
     },
     {
       "ticker": "MRVL",
@@ -89,7 +95,7 @@
       "secUrl": null,
       "isNewTicker": false,
       "ipoNote": "",
-      "daysLeft": 26
+      "daysLeft": 25
     },
     {
       "ticker": "LLY",
@@ -111,7 +117,7 @@
       "secUrl": null,
       "isNewTicker": false,
       "ipoNote": "",
-      "daysLeft": 61
+      "daysLeft": 60
     },
     {
       "ticker": "MSFT",
@@ -133,7 +139,7 @@
       "secUrl": null,
       "isNewTicker": false,
       "ipoNote": "",
-      "daysLeft": 67
+      "daysLeft": 66
     }
   ],
   "tickerMeta": {
