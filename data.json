@@ -1,20 +1,26 @@
 {
-  "updatedAt": "2026-12-15T11:08:47.451104+00:00",
-  "updatedAtCST": "2026-12-15 19:08 CST",
+  "updatedAt": "2026-12-15T19:54:32.452922+00:00",
+  "updatedAtCST": "2026-12-16 03:54 CST",
   "dateFrom": "2026-12-15",
   "dateTo": "2027-03-15",
   "totalTickers": 30,
   "dataNote": "数据来源：Polygon（主）+ SEC EDGAR（新上市兜底）。FMP免费层不支持按ticker查询已禁用。",
   "stats": {
-    "total": 5,
+    "total": 6,
     "confirmed2": 0,
-    "single": 5,
+    "single": 6,
     "conflict": 0,
-    "urgent7d": 1
+    "urgent7d": 2
   },
   "alerts": {
     "conflicts": [],
     "urgent": [
+      {
+        "ticker": "EWY",
+        "exDate": "2026-12-15",
+        "type": "现金分红",
+        "daysLeft": 0
+      },
       {
         "ticker": "AVGO",
         "exDate": "2026-12-21",
@@ -25,6 +31,28 @@
     "newTickers": []
   },
   "events": [
+    {
+      "ticker": "EWY",
+      "exDate": "2026-12-15",
+      "type": "CASH",
+      "typeLabel": "现金分红",
+      "declarationDate": "2025-09-08",
+      "recordDate": "2026-12-15",
+      "payDate": "2026-12-18",
+      "cashAmount": 16.081677,
+      "ratio": null,
+      "splitTo": null,
+      "splitFrom": null,
+      "confidence": "single",
+      "conflicts": [],
+      "sourcePoly": true,
+      "sourceFmp": false,
+      "sourceSec": false,
+      "secUrl": null,
+      "isNewTicker": false,
+      "ipoNote": "",
+      "daysLeft": 0
+    },
     {
       "ticker": "AVGO",
       "exDate": "2026-12-21",
@@ -74,7 +102,7 @@
       "exDate": "2027-01-08",
       "type": "CASH",
       "typeLabel": "现金分红",
-      "declarationDate": "2026-12-14",
+      "declarationDate": "2026-12-11",
       "recordDate": "2027-01-08",
       "payDate": "2027-01-25",
       "cashAmount": 0.5,
