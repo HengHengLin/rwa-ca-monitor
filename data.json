@@ -1,23 +1,52 @@
 {
-  "updatedAt": "2026-12-29T07:41:32.457402+00:00",
-  "updatedAtCST": "2026-12-29 15:41 CST",
+  "updatedAt": "2026-12-29T21:07:26.353337+00:00",
+  "updatedAtCST": "2026-12-30 05:07 CST",
   "dateFrom": "2026-12-29",
   "dateTo": "2027-03-29",
   "totalTickers": 30,
   "dataNote": "数据来源：Polygon（主）+ SEC EDGAR（新上市兜底）。FMP免费层不支持按ticker查询已禁用。",
   "stats": {
-    "total": 4,
+    "total": 5,
     "confirmed2": 0,
-    "single": 4,
+    "single": 5,
     "conflict": 0,
-    "urgent7d": 0
+    "urgent7d": 1
   },
   "alerts": {
     "conflicts": [],
-    "urgent": [],
+    "urgent": [
+      {
+        "ticker": "SOXL",
+        "exDate": "2026-12-29",
+        "type": "现金分红",
+        "daysLeft": 0
+      }
+    ],
     "newTickers": []
   },
   "events": [
+    {
+      "ticker": "SOXL",
+      "exDate": "2026-12-29",
+      "type": "CASH",
+      "typeLabel": "现金分红",
+      "declarationDate": "2026-12-28",
+      "recordDate": "2026-12-29",
+      "payDate": "2027-01-06",
+      "cashAmount": 0.1518,
+      "ratio": null,
+      "splitTo": null,
+      "splitFrom": null,
+      "confidence": "single",
+      "conflicts": [],
+      "sourcePoly": true,
+      "sourceFmp": false,
+      "sourceSec": false,
+      "secUrl": null,
+      "isNewTicker": false,
+      "ipoNote": "",
+      "daysLeft": 0
+    },
     {
       "ticker": "MRVL",
       "exDate": "2027-01-08",
