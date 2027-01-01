@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-31T20:50:59.652967+00:00",
-  "updatedAtCST": "2027-01-01 04:50 CST",
-  "dateFrom": "2026-12-31",
-  "dateTo": "2027-03-31",
+  "updatedAt": "2027-01-01T07:33:50.804771+00:00",
+  "updatedAtCST": "2027-01-01 15:33 CST",
+  "dateFrom": "2027-01-01",
+  "dateTo": "2027-04-01",
   "totalTickers": 30,
   "dataNote": "数据来源：Polygon（主）+ SEC EDGAR（新上市兜底）。FMP免费层不支持按ticker查询已禁用。",
   "stats": {
@@ -10,11 +10,24 @@
     "confirmed2": 0,
     "single": 4,
     "conflict": 0,
-    "urgent7d": 0
+    "urgent7d": 2
   },
   "alerts": {
     "conflicts": [],
-    "urgent": [],
+    "urgent": [
+      {
+        "ticker": "MRVL",
+        "exDate": "2027-01-08",
+        "type": "现金分红",
+        "daysLeft": 7
+      },
+      {
+        "ticker": "ORCL",
+        "exDate": "2027-01-08",
+        "type": "现金分红",
+        "daysLeft": 7
+      }
+    ],
     "newTickers": []
   },
   "events": [
@@ -38,7 +51,7 @@
       "secUrl": null,
       "isNewTicker": false,
       "ipoNote": "",
-      "daysLeft": 8
+      "daysLeft": 7
     },
     {
       "ticker": "ORCL",
@@ -60,7 +73,7 @@
       "secUrl": null,
       "isNewTicker": false,
       "ipoNote": "",
-      "daysLeft": 8
+      "daysLeft": 7
     },
     {
       "ticker": "LLY",
@@ -82,7 +95,7 @@
       "secUrl": null,
       "isNewTicker": false,
       "ipoNote": "",
-      "daysLeft": 43
+      "daysLeft": 42
     },
     {
       "ticker": "MSFT",
@@ -104,7 +117,7 @@
       "secUrl": null,
       "isNewTicker": false,
       "ipoNote": "",
-      "daysLeft": 49
+      "daysLeft": 48
     }
   ],
   "tickerMeta": {
